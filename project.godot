@@ -13,6 +13,6 @@ config_version=5
 config/name="RCON Module Tests"
 config/features=PackedStringArray("4.3.2", "Forward Plus")
 
-[editor_plugins]
+[autowork]
 
-enabled=PackedStringArray("res://addons/gut/plugin.cfg")
+run_tests_on_startup=false

@@ -1,4 +1,4 @@
-extends GutTest
+extends AutoworkTest
 
 var server: RCONServer
 var client: RCONClient
@@ -7,7 +7,7 @@ var server_started = [false]
 var client_connected = [false]
 var client_auth_failed = [false]
 
-func before_all():
+func _before_all():
 	server = RCONServer.new()
 	client = RCONClient.new()
 
@@ -52,7 +52,7 @@ func test_002_battleye_auth_failure():
 	be_client.disconnect_from_server()
 	be_server.stop_server()
 
-func after_all():
+func _after_all():
 	if client != null:
 		client.disconnect_from_server()
 	if server != null:

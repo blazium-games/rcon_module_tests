@@ -1,4 +1,4 @@
-extends GutTest
+extends AutoworkTest
 
 var server: RCONServer
 var client: RCONClient
@@ -8,7 +8,7 @@ var client_connected = [false]
 var client_authenticated = [false]
 var command_responses = []
 
-func before_all():
+func _before_all():
 	server = RCONServer.new()
 	client = RCONClient.new()
 
@@ -67,7 +67,7 @@ func test_003_send_command():
 		assert_eq(command_responses[0][0], "test_command hello", "Command matched")
 		assert_eq(command_responses[0][1], "Response received: test_command hello", "Server response perfectly matched Source evaluations!")
 
-func after_all():
+func _after_all():
 	if server:
 		server.stop_server()
 	if client:

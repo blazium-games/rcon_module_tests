@@ -1,4 +1,4 @@
-extends GutTest
+extends AutoworkTest
 
 var server: RCONServer
 var client: RCONClient
@@ -8,7 +8,7 @@ var client_connected = [false]
 var client_authenticated = [false]
 var command_responses = []
 
-func before_all():
+func _before_all():
 	server = RCONServer.new()
 	client = RCONClient.new()
 
@@ -69,7 +69,7 @@ func test_003_send_command():
 		assert_eq(command_responses[0][0], "say welcome", "Command matched")
 		assert_eq(command_responses[0][1], "Server: welcome", "Server response perfectly matched BattlEye evaluations!")
 
-func after_all():
+func _after_all():
 	if client != null:
 		client.disconnect_from_server()
 	if server != null:
