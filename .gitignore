@@ -1,4 +1,4 @@
-﻿# Godot 4+ specific ignores
+# Godot 4+ specific ignores
 .godot/
 secrets.json
 .env
@@ -6,3 +6,5 @@ secrets.json
 .vs/
 .idea/
 tmp/
+blazium/
+results/
