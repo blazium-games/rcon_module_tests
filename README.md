@@ -1,5 +1,25 @@
 # Blazium Engine RCON Module Tests
 
+<p align="center"><img src=".github/readme/card.png" width="100%" alt="RCON module tests for Blazium Engine"></p>
+
+**RCON:** Source RCON server and client for remote admin commands on game servers.
+
+Main classes: `RCONServer`, `RCONClient`, `RCONPacket`.
+
+## Watch it run
+
+<a href="https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-rcon-walkthrough.mp4"><img src=".github/readme/results.png" width="100%" alt="The RCON tests running on Blazium 0.9.83"></a>
+
+Recorded on 2026-12-19 with the released Blazium 0.9.83 editor for Windows (Godot 4.8 line): **8 tests, 21 checks, none failing.** [Watch the walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-rcon-walkthrough.mp4) (27 s). It shows the test files, the code of one test and the real run, with nothing typed by hand.
+
+Run the same tests yourself from this folder:
+
+```bash
+blazium --headless --path . -s run_tests.gd
+```
+
+Read more: [RCON on the Blazium blog](https://blazium.app/news/rcon-module).
+
 This repository contains Autowork tests that comprehensively validate the
 functionality of the integrated C++ RCON implementation within
 the [Blazium Engine](https://github.com/blazium-games/blazium).
